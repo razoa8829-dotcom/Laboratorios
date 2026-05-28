@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Laboratorios Santa Fe</title>
+    <link rel="stylesheet" href="santafelab.css">
+    <script>
+        function toggleInfo(id) {
+            const element = document.getElementById(id);
+            element.style.display = element.style.display === 'block' ? 'none' : 'block';
+        }
+    </script>
+</head>
+<body>
+
+<header>
+    <h1>Laboratorios Santa Fe</h1>
+    <p>Tu salud, nuestro compromiso</p>
+</header>
+
+<nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#nosotros">Nosotros</a>
+    <a href="#contacto">Contacto</a>
+</nav>
+
+<section id="inicio" class="hero">
+    <h2>Análisis clínicos confiables</h2>
+    <p>Más de 16 años cuidando tu salud en La Paz, B.C.S.</p>
+</section>
+
+<section id="servicios">
+    <h2>Servicios</h2>
+    <div class="cards">
+
+        <div class="card" onclick="toggleInfo('info1')">
+            <h3>Análisis clínicos</h3>
+            <p><img class="clinicos" src="./clinicos.jpg" alt=""></p>
+            <p>Click para más información</p>
+            <div id="info1" class="info">
+                <p>Realizamos estudios de sangre, orina y química clínica para evaluar tu estado de salud. Los resultados ayudan a detectar enfermedades a tiempo.</p>
+            </div>
+        </div>
+
+        <div class="card" onclick="toggleInfo('info2')">
+            <h3>Microbiología</h3>
+            <p><img class="microbiologia" src="./microbiologia.jpg" alt=""></p>
+            <p>Click para más información</p>
+            <div id="info2" class="info">
+                <p>Analizamos muestras para identificar bacterias, virus u hongos, permitiendo diagnósticos precisos y tratamientos adecuados.</p>
+            </div>
+        </div>
+
+        <div class="card" onclick="toggleInfo('info3')">
+            <h3>Estudios especiales</h3>
+            <p><img class="especiales" src="./especiales.jpg" alt=""></p>
+            <p>Click para más información</p>
+            <div id="info3" class="info">
+                <p>Incluye pruebas hormonales, genéticas y estudios avanzados con tecnología moderna para diagnósticos más completos.</p>
+            </div>
+        </div>
+
+        <div class="card" onclick="toggleInfo('info4')">
+            <h3>Toma a domicilio</h3>
+            <p><img class="domicilio" src="./domicilio.jpg" alt=""></p>
+            <p>Click para más información</p>
+            <div id="info4" class="info">
+                <p>Un profesional acude a tu hogar para tomar muestras de forma segura, evitando traslados y facilitando el proceso.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section id="nosotros">
+    <h2>Sobre nosotros</h2>
+    <p>
+        En Laboratorios Santa Fe ofrecemos servicios de análisis clínicos con
+        alta calidad, tecnología moderna y atención personalizada.
+    </p>
+</section>
+
+<section id="contacto">
+    <h2>Contacto</h2>
+    <p>📍 La Paz, Baja California Sur Esq. Cereza, Misioneros Combonianos 301, Indeco, Molino Harinero II, 23070 </p>
+    <p>📞 Tel: 612-000-0000</p>
+    <p>✉️ Email: contacto@labsantafe.com</p>
+</section>
+
+<footer>
+    <p>© 2026 Laboratorios Santa Fe</p>
+</footer>
+
+</body>
+</html>
